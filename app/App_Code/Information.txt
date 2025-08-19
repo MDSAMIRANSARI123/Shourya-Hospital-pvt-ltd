@@ -1,0 +1,6 @@
+id 	Ledger		Groupid		GroupName
+4	Purchase		19		Purchase Accounts
+5	Sales			18		Sales Accounts
+6	Extra Charges	9		Indirect Expenses
+7	Discount		10		Indirect Income
+8	Duties & Taxes  20		Duties & Taxes
